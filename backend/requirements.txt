@@ -1,0 +1,13 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-SQLAlchemy==3.0.5
+Flask-Migrate==4.0.4
+PyMySQL==1.1.2
+redis==4.6.0
+requests==2.31.0
+# openai==1.6.1  # 暂时注释，避免兼容问题
+tencentcloud-sdk-python==3.0.878
+werkzeug==2.3.7
+python-dotenv==1.0.0
+SQLAlchemy==2.0.16  # 使用更稳定的版本
+Jinja2==3.1.2

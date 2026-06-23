@@ -1,0 +1,456 @@
+{
+  "faqs": [
+    {
+      "id": 1000,
+      "question": "I'm calling about package damaged on delivery. Can someone help me?",
+      "answer": "Good day! I'll personally help you resolve package damaged on delivery. Could you share your order ID?",
+      "category": "客服场景-package damaged on delivery",
+      "tags": "客服,package damaged on delivery,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1001,
+      "question": "Hi, I'm contacting you because gift card balance incorrect.",
+      "answer": "Thank you for contacting us. I understand your frustration with gift card balance incorrect. Can I verify your identity first?",
+      "category": "客服场景-gift card balance incorrect",
+      "tags": "客服,gift card balance incorrect,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1002,
+      "question": "I'm calling about subscription charged twice. Can someone help me?",
+      "answer": "Thank you for contacting us. I understand your frustration with subscription charged twice. Can I verify your identity first?",
+      "category": "客服场景-subscription charged twice",
+      "tags": "客服,subscription charged twice,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1003,
+      "question": "Hi, I wanted to reach out since item missing from package and I need this resolved.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with item missing from package, could you provide your account email?",
+      "category": "客服场景-item missing from package",
+      "tags": "客服,item missing from package,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1004,
+      "question": "Hi, I'm contacting you because account password reset not working.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with account password reset not working, could you provide your account email?",
+      "category": "客服场景-account password reset not working",
+      "tags": "客服,account password reset not working,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1005,
+      "question": "Hi, I wanted to reach out since account hacked and I need this resolved.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into account hacked for you. Can I have your order number?",
+      "category": "客服场景-account hacked",
+      "tags": "客服,account hacked,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1006,
+      "question": "Hello, I have a complaint — order never arrived.",
+      "answer": "Thank you for contacting us. I understand your frustration with order never arrived. Can I verify your identity first?",
+      "category": "客服场景-order never arrived",
+      "tags": "客服,order never arrived,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1007,
+      "question": "Good morning. I'm frustrated because refund not processed.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with refund not processed, could you provide your account email?",
+      "category": "客服场景-refund not processed",
+      "tags": "客服,refund not processed,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1008,
+      "question": "Good morning. I'm frustrated because invoice not received.",
+      "answer": "Good day! I'll personally help you resolve invoice not received. Could you share your order ID?",
+      "category": "客服场景-invoice not received",
+      "tags": "客服,invoice not received,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1009,
+      "question": "Hi, I'm contacting you because delivery address error.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with delivery address error, could you provide your account email?",
+      "category": "客服场景-delivery address error",
+      "tags": "客服,delivery address error,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1010,
+      "question": "Hi, I wanted to reach out since wrong item received and I need this resolved.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into wrong item received for you. Can I have your order number?",
+      "category": "客服场景-wrong item received",
+      "tags": "客服,wrong item received,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1011,
+      "question": "Hi, I wanted to reach out since refund not processed and I need this resolved.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with refund not processed, could you provide your account email?",
+      "category": "客服场景-refund not processed",
+      "tags": "客服,refund not processed,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1012,
+      "question": "Good morning. I'm frustrated because loyalty points missing.",
+      "answer": "Thank you for contacting us. I understand your frustration with loyalty points missing. Can I verify your identity first?",
+      "category": "客服场景-loyalty points missing",
+      "tags": "客服,loyalty points missing,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1013,
+      "question": "Hey there, I need help. Gift card balance incorrect.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into gift card balance incorrect for you. Can I have your order number?",
+      "category": "客服场景-gift card balance incorrect",
+      "tags": "客服,gift card balance incorrect,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1014,
+      "question": "Good morning. I'm frustrated because order never arrived.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into order never arrived for you. Can I have your order number?",
+      "category": "客服场景-order never arrived",
+      "tags": "客服,order never arrived,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1015,
+      "question": "Hey there, I need help. Package damaged on delivery.",
+      "answer": "Thank you for contacting us. I understand your frustration with package damaged on delivery. Can I verify your identity first?",
+      "category": "客服场景-package damaged on delivery",
+      "tags": "客服,package damaged on delivery,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1016,
+      "question": "Hey there, I need help. Subscription charged twice.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with subscription charged twice, could you provide your account email?",
+      "category": "客服场景-subscription charged twice",
+      "tags": "客服,subscription charged twice,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1017,
+      "question": "Hi, I wanted to reach out since subscription charged twice and I need this resolved.",
+      "answer": "Good day! I'll personally help you resolve subscription charged twice. Could you share your order ID?",
+      "category": "客服场景-subscription charged twice",
+      "tags": "客服,subscription charged twice,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1018,
+      "question": "Hey there, I need help. Account hacked.",
+      "answer": "Good day! I'll personally help you resolve account hacked. Could you share your order ID?",
+      "category": "客服场景-account hacked",
+      "tags": "客服,account hacked,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1019,
+      "question": "Good morning. I'm frustrated because invoice not received.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with invoice not received, could you provide your account email?",
+      "category": "客服场景-invoice not received",
+      "tags": "客服,invoice not received,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1020,
+      "question": "Hey there, I need help. Invoice not received.",
+      "answer": "Good day! I'll personally help you resolve invoice not received. Could you share your order ID?",
+      "category": "客服场景-invoice not received",
+      "tags": "客服,invoice not received,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1021,
+      "question": "Hi, I wanted to reach out since promo code not applied and I need this resolved.",
+      "answer": "Good day! I'll personally help you resolve promo code not applied. Could you share your order ID?",
+      "category": "客服场景-promo code not applied",
+      "tags": "客服,promo code not applied,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1022,
+      "question": "Hi, I wanted to reach out since item missing from package and I need this resolved.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into item missing from package for you. Can I have your order number?",
+      "category": "客服场景-item missing from package",
+      "tags": "客服,item missing from package,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1023,
+      "question": "Hey there, I need help. Account password reset not working.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into account password reset not working for you. Can I have your order number?",
+      "category": "客服场景-account password reset not working",
+      "tags": "客服,account password reset not working,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1024,
+      "question": "Hi, I'm contacting you because package damaged on delivery.",
+      "answer": "Thank you for contacting us. I understand your frustration with package damaged on delivery. Can I verify your identity first?",
+      "category": "客服场景-package damaged on delivery",
+      "tags": "客服,package damaged on delivery,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1025,
+      "question": "Hi, I'm contacting you because account password reset not working.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into account password reset not working for you. Can I have your order number?",
+      "category": "客服场景-account password reset not working",
+      "tags": "客服,account password reset not working,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1026,
+      "question": "Good morning. I'm frustrated because account hacked.",
+      "answer": "Good day! I'll personally help you resolve account hacked. Could you share your order ID?",
+      "category": "客服场景-account hacked",
+      "tags": "客服,account hacked,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1027,
+      "question": "Hi, I wanted to reach out since account hacked and I need this resolved.",
+      "answer": "Good day! I'll personally help you resolve account hacked. Could you share your order ID?",
+      "category": "客服场景-account hacked",
+      "tags": "客服,account hacked,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1028,
+      "question": "Hey there, I need help. Package damaged on delivery.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into package damaged on delivery for you. Can I have your order number?",
+      "category": "客服场景-package damaged on delivery",
+      "tags": "客服,package damaged on delivery,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1029,
+      "question": "I'm calling about gift card balance incorrect. Can someone help me?",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with gift card balance incorrect, could you provide your account email?",
+      "category": "客服场景-gift card balance incorrect",
+      "tags": "客服,gift card balance incorrect,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1030,
+      "question": "Hello, I have a complaint — return not accepted.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into return not accepted for you. Can I have your order number?",
+      "category": "客服场景-return not accepted",
+      "tags": "客服,return not accepted,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1031,
+      "question": "Hi, I'm contacting you because gift card balance incorrect.",
+      "answer": "Thank you for contacting us. I understand your frustration with gift card balance incorrect. Can I verify your identity first?",
+      "category": "客服场景-gift card balance incorrect",
+      "tags": "客服,gift card balance incorrect,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1032,
+      "question": "Good morning. I'm frustrated because item missing from package.",
+      "answer": "Thank you for contacting us. I understand your frustration with item missing from package. Can I verify your identity first?",
+      "category": "客服场景-item missing from package",
+      "tags": "客服,item missing from package,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1033,
+      "question": "Hey there, I need help. Wrong item received.",
+      "answer": "Thank you for contacting us. I understand your frustration with wrong item received. Can I verify your identity first?",
+      "category": "客服场景-wrong item received",
+      "tags": "客服,wrong item received,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1034,
+      "question": "Good morning. I'm frustrated because invoice not received.",
+      "answer": "Thank you for contacting us. I understand your frustration with invoice not received. Can I verify your identity first?",
+      "category": "客服场景-invoice not received",
+      "tags": "客服,invoice not received,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1035,
+      "question": "Hello, I have a complaint — wrong item received.",
+      "answer": "Thank you for contacting us. I understand your frustration with wrong item received. Can I verify your identity first?",
+      "category": "客服场景-wrong item received",
+      "tags": "客服,wrong item received,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1036,
+      "question": "Hello, I have a complaint — invoice not received.",
+      "answer": "Thank you for contacting us. I understand your frustration with invoice not received. Can I verify your identity first?",
+      "category": "客服场景-invoice not received",
+      "tags": "客服,invoice not received,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1037,
+      "question": "Hi, I wanted to reach out since account password reset not working and I need this resolved.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into account password reset not working for you. Can I have your order number?",
+      "category": "客服场景-account password reset not working",
+      "tags": "客服,account password reset not working,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1038,
+      "question": "Hello, I have a complaint — loyalty points missing.",
+      "answer": "Good day! I'll personally help you resolve loyalty points missing. Could you share your order ID?",
+      "category": "客服场景-loyalty points missing",
+      "tags": "客服,loyalty points missing,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1039,
+      "question": "Hello, I have a complaint — wrong item received.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with wrong item received, could you provide your account email?",
+      "category": "客服场景-wrong item received",
+      "tags": "客服,wrong item received,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1040,
+      "question": "I'm calling about delivery address error. Can someone help me?",
+      "answer": "Good day! I'll personally help you resolve delivery address error. Could you share your order ID?",
+      "category": "客服场景-delivery address error",
+      "tags": "客服,delivery address error,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1041,
+      "question": "Hi, I wanted to reach out since refund not processed and I need this resolved.",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with refund not processed, could you provide your account email?",
+      "category": "客服场景-refund not processed",
+      "tags": "客服,refund not processed,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1042,
+      "question": "I'm calling about account password reset not working. Can someone help me?",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with account password reset not working, could you provide your account email?",
+      "category": "客服场景-account password reset not working",
+      "tags": "客服,account password reset not working,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1043,
+      "question": "I'm calling about promo code not applied. Can someone help me?",
+      "answer": "Hi! I'm sorry to hear about this. To assist you with promo code not applied, could you provide your account email?",
+      "category": "客服场景-promo code not applied",
+      "tags": "客服,promo code not applied,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1044,
+      "question": "Hello, I have a complaint — order cancelled without notice.",
+      "answer": "Good day! I'll personally help you resolve order cancelled without notice. Could you share your order ID?",
+      "category": "客服场景-order cancelled without notice",
+      "tags": "客服,order cancelled without notice,impatient executive",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1045,
+      "question": "I'm calling about wrong item received. Can someone help me?",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into wrong item received for you. Can I have your order number?",
+      "category": "客服场景-wrong item received",
+      "tags": "客服,wrong item received,elderly user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1046,
+      "question": "Hey there, I need help. Item missing from package.",
+      "answer": "Good day! I'll personally help you resolve item missing from package. Could you share your order ID?",
+      "category": "客服场景-item missing from package",
+      "tags": "客服,item missing from package,tech-savvy user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1047,
+      "question": "Hello, I have a complaint — account hacked.",
+      "answer": "Hello! I sincerely apologize for the inconvenience. Let me look into account hacked for you. Can I have your order number?",
+      "category": "客服场景-account hacked",
+      "tags": "客服,account hacked,calm and patient user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1048,
+      "question": "Hi, I wanted to reach out since loyalty points missing and I need this resolved.",
+      "answer": "Good day! I'll personally help you resolve loyalty points missing. Could you share your order ID?",
+      "category": "客服场景-loyalty points missing",
+      "tags": "客服,loyalty points missing,frustrated user",
+      "hit_count": 0,
+      "is_active": true
+    },
+    {
+      "id": 1049,
+      "question": "Hi, I'm contacting you because order never arrived.",
+      "answer": "Thank you for contacting us. I understand your frustration with order never arrived. Can I verify your identity first?",
+      "category": "客服场景-order never arrived",
+      "tags": "客服,order never arrived,confused beginner",
+      "hit_count": 0,
+      "is_active": true
+    }
+  ],
+  "import_time": "2026-06-22T18:19:24.408341",
+  "source": "ai-training-datasets/customer-service"
+}

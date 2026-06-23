@@ -1,0 +1,110 @@
+# ==================== 敏感信息 ====================
+# 环境变量文件（包含API密钥）
+.env
+*.env
+backend/.env
+frontend/.env
+
+# API密钥和凭证
+*_key.txt
+*_secret.txt
+credentials.json
+
+# ==================== Python ====================
+# 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 测试和覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# ==================== 数据库 ====================
+# SQLite数据库
+*.db
+*.sqlite
+*.sqlite3
+instance/
+backend/instance/
+
+# MySQL
+*.sql.gz
+
+# ==================== 前端 ====================
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# 构建输出
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# ==================== 日志文件 ====================
+*.log
+logs/
+*.log.*
+
+# ==================== 系统文件 ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ==================== 临时文件 ====================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~.backup
+
+# ==================== Docker ====================
+docker-compose.override.yml
+
+# ==================== 其他 ====================
+# 上传文件
+uploads/
+static/uploads/
+
+# 缓存
+.cache/
+.sass-cache/
+
+# 编辑器备份
+*.bak
+*.orig
